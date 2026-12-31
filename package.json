@@ -1,8 +1,27 @@
 {
   "name": "pickaxe-depths",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "A 3D incremental mining game built with Three.js, TypeScript, and bitECS — featuring autonomous AI helpers, spatial rock Web Audio, active cave events, and 10 ore tiers.",
   "private": true,
   "type": "module",
+  "author": "GeorgeJogic",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GeorgeJogic/pickaxe-depths.git"
+  },
+  "keywords": [
+    "threejs",
+    "typescript",
+    "vite",
+    "webgl",
+    "bitecs",
+    "ecs",
+    "3d-game",
+    "incremental-game",
+    "web-audio-api",
+    "vitest"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
