@@ -1,0 +1,68 @@
+[
+  {
+    "id": "layer_surface_shaft",
+    "name": "Surface Shaft",
+    "depthIndex": 0,
+    "requiredTier": 1,
+    "wallColor": "#4b5263",
+    "ambientColor": "#64748b",
+    "fogDensity": 0.015,
+    "oreWeights": { "ore_stone": 1.0 },
+    "hazardType": "none"
+  },
+  {
+    "id": "layer_coal_seam",
+    "name": "Coal Seam",
+    "depthIndex": 1,
+    "requiredTier": 2,
+    "wallColor": "#2d313a",
+    "ambientColor": "#475569",
+    "fogDensity": 0.02,
+    "oreWeights": { "ore_stone": 0.35, "ore_coal": 0.65 },
+    "hazardType": "dust"
+  },
+  {
+    "id": "layer_copper_veins",
+    "name": "Copper Veins",
+    "depthIndex": 2,
+    "requiredTier": 3,
+    "wallColor": "#4a382e",
+    "ambientColor": "#7c5c49",
+    "fogDensity": 0.022,
+    "oreWeights": { "ore_coal": 0.25, "ore_copper": 0.55, "ore_iron": 0.2 },
+    "hazardType": "drips"
+  },
+  {
+    "id": "layer_silver_caverns",
+    "name": "Silver Caverns",
+    "depthIndex": 3,
+    "requiredTier": 5,
+    "wallColor": "#333d4b",
+    "ambientColor": "#607087",
+    "fogDensity": 0.025,
+    "oreWeights": { "ore_iron": 0.2, "ore_silver": 0.55, "ore_gold": 0.25 },
+    "hazardType": "gas"
+  },
+  {
+    "id": "layer_crystal_depths",
+    "name": "Crystal Depths",
+    "depthIndex": 4,
+    "requiredTier": 7,
+    "wallColor": "#2a1f3d",
+    "ambientColor": "#6b46c1",
+    "fogDensity": 0.028,
+    "oreWeights": { "ore_gold": 0.15, "ore_ruby": 0.45, "ore_diamond": 0.4 },
+    "hazardType": "drips"
+  },
+  {
+    "id": "layer_abyssal_void",
+    "name": "Abyssal Void",
+    "depthIndex": 5,
+    "requiredTier": 9,
+    "wallColor": "#161124",
+    "ambientColor": "#4c1d95",
+    "fogDensity": 0.032,
+    "oreWeights": { "ore_obsidian": 0.55, "ore_void_crystal": 0.45 },
+    "hazardType": "lava"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "quest_first_stone",
+    "title": "First Strike",
+    "description": "Mine 25 ores of any kind.",
+    "metric": "totalOresMined",
+    "target": 25,
+    "rewardCurrency": "120"
+  },
+  {
+    "id": "quest_click_frenzy",
+    "title": "Steady Swing",
+    "description": "Land 100 pickaxe clicks.",
+    "metric": "totalClicks",
+    "target": 100,
+    "rewardCurrency": "300"
+  },
+  {
+    "id": "quest_deep_miner",
+    "title": "Deep Extraction",
+    "description": "Mine 250 total ores.",
+    "metric": "totalOresMined",
+    "target": 250,
+    "rewardCurrency": "1500"
+  },
+  {
+    "id": "quest_wealth_builder",
+    "title": "Golden Vein",
+    "description": "Earn 10,000 total gold.",
+    "metric": "totalCurrencyEarned",
+    "target": 10000,
+    "rewardCurrency": "4000"
+  },
+  {
+    "id": "quest_first_prestige",
+    "title": "Collapse & Rebuild",
+    "description": "Complete your first Prestige reset.",
+    "metric": "prestigeCount",
+    "target": 1,
+    "rewardCurrency": "25000"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "helper_auto_drill",
+    "name": "Auto-Drill",
+    "kind": "drill",
+    "baseCost": "75",
+    "costGrowth": 1.25,
+    "baseDamage": 6,
+    "attackRate": 1.2,
+    "moveSpeed": 0,
+    "requiredTier": 1
+  },
+  {
+    "id": "helper_minecart",
+    "name": "Minecart Hauler",
+    "kind": "cart",
+    "baseCost": "400",
+    "costGrowth": 1.28,
+    "baseDamage": 24,
+    "attackRate": 1.5,
+    "moveSpeed": 3.5,
+    "requiredTier": 2
+  },
+  {
+    "id": "helper_mining_drone",
+    "name": "Mining Drone",
+    "kind": "drone",
+    "baseCost": "2200",
+    "costGrowth": 1.32,
+    "baseDamage": 95,
+    "attackRate": 2.2,
+    "moveSpeed": 5.0,
+    "requiredTier": 3
+  }
+]

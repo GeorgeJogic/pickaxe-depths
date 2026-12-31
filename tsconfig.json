@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+    "baseUrl": ".",
+    "paths": {
+      "@core/*": ["src/core/*"],
+      "@ecs/*": ["src/ecs/*"],
+      "@data/*": ["src/data/*"],
+      "@render/*": ["src/render/*"],
+      "@physics/*": ["src/physics/*"],
+      "@ui/*": ["src/ui/*"],
+      "@audio/*": ["src/audio/*"],
+      "@ai/*": ["src/ai/*"],
+      "@gameplay/*": ["src/gameplay/*"],
+      "@save/*": ["src/save/*"],
+      "@net/*": ["src/net/*"],
+      "@tools/*": ["src/tools/*"]
+    }
+  },
+  "include": ["src"]
+}

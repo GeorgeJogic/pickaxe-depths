@@ -1,0 +1,62 @@
+[
+  {
+    "id": "upg_sharpened_edge",
+    "name": "Sharpened Edge",
+    "description": "Increases click mining damage by +25% per level.",
+    "baseCost": "15",
+    "costGrowth": 1.38,
+    "maxLevel": 50,
+    "effect": { "type": "clickDamageMult", "valuePerLevel": 0.25 },
+    "requiredTier": 1
+  },
+  {
+    "id": "upg_lucky_strike",
+    "name": "Lucky Strike",
+    "description": "Adds +2% critical hit chance per level.",
+    "baseCost": "60",
+    "costGrowth": 1.55,
+    "maxLevel": 20,
+    "effect": { "type": "critChanceAdd", "valuePerLevel": 0.02 },
+    "requiredTier": 1
+  },
+  {
+    "id": "upg_ore_refining",
+    "name": "Ore Refining",
+    "description": "Increases ore sell value by +20% per level.",
+    "baseCost": "100",
+    "costGrowth": 1.45,
+    "maxLevel": 40,
+    "effect": { "type": "oreValueMult", "valuePerLevel": 0.2 },
+    "requiredTier": 2
+  },
+  {
+    "id": "upg_helper_overclock",
+    "name": "Helper Overclock",
+    "description": "Increases automated helper mining rate by +15% per level.",
+    "baseCost": "250",
+    "costGrowth": 1.5,
+    "maxLevel": 35,
+    "effect": { "type": "autoRateMult", "valuePerLevel": 0.15 },
+    "requiredTier": 2
+  },
+  {
+    "id": "upg_satchel_expansion",
+    "name": "Satchel Expansion",
+    "description": "Increases ore inventory capacity by +150 per level.",
+    "baseCost": "80",
+    "costGrowth": 1.4,
+    "maxLevel": 30,
+    "effect": { "type": "inventoryCapacityAdd", "valuePerLevel": 150 },
+    "requiredTier": 1
+  },
+  {
+    "id": "upg_deep_shift",
+    "name": "Deep Shift",
+    "description": "Increases offline idle earnings efficiency by +10% per level.",
+    "baseCost": "500",
+    "costGrowth": 1.65,
+    "maxLevel": 10,
+    "effect": { "type": "offlineEfficiencyAdd", "valuePerLevel": 0.1 },
+    "requiredTier": 3
+  }
+]
